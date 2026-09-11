@@ -1,5 +1,3 @@
-# Workaround: `ERR_REQUIRE_ESM` on Vercel / Netlify / AWS Lambda
-
 If your deployment crashes at startup with something like:
 
 ```
